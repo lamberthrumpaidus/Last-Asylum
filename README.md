@@ -43,3 +43,12 @@ Buka `http://localhost:8000/` melalui browser. Gunakan browser dengan dukungan g
 <div align="center">
   <sub>Dikembangkan oleh <a href="https://github.com/lamberthrumpaidus/lamberthrumpaidus">Lamberth Rumpaidus</a></sub>
 </div>
+
+
+---
+
+## Akses Resmi
+
+- **Website Utama**: [https://lamberthrumpaidus.tech/lastasylum/](https://lamberthrumpaidus.tech/lastasylum/)
+- **Portofolio Gateway**: [https://lamberthrumpaidus.tech/](https://lamberthrumpaidus.tech/)
+- **Kredit**: Create by LamberthRumpaidus
